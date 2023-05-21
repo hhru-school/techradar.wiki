@@ -40,37 +40,7 @@ _here might have been TS request_
 ### Delete
 
 ## Radar
-This entity is not a full radar, it contains only following fields:
-```
-id
-name
-company_id
-author_id
-creation_time
-last_change_time
-```
-Last two fields does not include in response. If you nevertheless need them, just tell me.
-### Create
-request:
-```json
-{
-    "name": "first_test_radar_2",
-    "authorId": 1,
-    "companyId": 1
-}
-```
-response:
-```json
-{
-    "id": 4,
-    "name": "first_test_radar_2",
-    "authorId": 1,
-    "companyId": 1
-}
-```
-
 ### Read
-Here you can get radar by it's id or all radars of the company:
 ### Update
 ### Delete
 
