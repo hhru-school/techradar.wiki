@@ -29,53 +29,86 @@ _here might have been TS request_
 }
 ```
 
-### Read Company
-### Update Company
-### Delete Company
+## Index Companies
+Shows all companies.
+### Authentication
 
-## User
-### Create
-### Read
-### Update
-### Delete
+### URL
+`GET /companies`
 
-## Radar
-### Read
-### Update
-### Delete
+### Request Parameters
+No parameters required
 
-## Quadrants
-### Create
-### Read
-### Update
-### Delete
+### Example Request
+_here might have been TS request_
 
-## Rings
-### Create
-### Read
-### Update
-### Delete
+### Response Parameters
+| Parameter  | Type | Description |
+| ------------- | ------------- | -------------- |
+| id  | long  | id of the requested company |
+| name  | string  | Name of the requested company |
 
-## Blips
-### Create
-### Read
-### Update
-### Delete
+### Example Response
+```json
+[
+    {
+        "id": 1,
+        "name": "HeadHunter"
+    },
+    {
+        "id": 2,
+        "name": "HeadHunter2"
+    }
+]
+```
 
-## Blip events
-### Create
-### Read
-### Update
-### Delete
+## Update Company
+## Delete Company
 
-## Radar versions
-### Create
-### Read
-### Update
-### Delete
+# User
+## Create
+## Read
+## Update
+## Delete
 
-## Container
-### Create
-### Read
-### Update
-### Delete
+# Radar
+## Create
+## Read
+## Update
+## Delete
+
+# Quadrants
+## Create
+## Read
+## Update
+## Delete
+
+# Rings
+## Create
+## Read
+## Update
+## Delete
+
+# Blips
+## Create
+## Read
+## Update
+## Delete
+
+# Blip events
+## Create
+## Read
+## Update
+## Delete
+
+# Radar versions
+## Create
+## Read
+## Update
+## Delete
+
+# Container
+## Create
+## Read
+## Update
+## Delete
